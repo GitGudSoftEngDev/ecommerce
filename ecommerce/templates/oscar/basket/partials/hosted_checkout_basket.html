@@ -167,6 +167,12 @@
                             {% endif %}
                         </button>
                     {% endfor %}
+					{# Translators: YooKassa is a Russian payment service brand name. #}
+                    <button type="button"
+                            class="btn btn-default payment-yookassa-placeholder"
+                            style="margin-left: 8px;">
+                        {% trans "Оплатить через ЮKassa" as tmsg %}{{ tmsg | force_escape }}
+                    </button>
                 {% endif %}
             </div>
         </div>

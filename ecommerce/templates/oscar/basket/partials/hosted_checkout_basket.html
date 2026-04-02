@@ -110,7 +110,7 @@
                         </div>
                     {% else %}
                         {# Hide the entire section if a custom BasketView doesn't pass in a voucher form #}
-                        {% if voucher_form %}
+                        {% comment %} {% if voucher_form %}
                             <div class="use-voucher col-sm-7 col-xs-8">
                                 <p id="voucher_form_link">
                                     <a href="#voucher">{% trans "Apply a coupon code" as tmsg %}{{ tmsg | force_escape }}</a>
@@ -118,6 +118,7 @@
                                 {% include 'oscar/basket/partials/add_voucher_form.html' %}
                             </div>
                         {% endif %}
+						{% endcomment %}
                     {% endif %}
                 {% endblock vouchers %}
             {% endif %}
